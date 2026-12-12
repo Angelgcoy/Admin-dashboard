@@ -1,0 +1,48 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.logo-section #logo-svg{
+    width: 48px;
+    height: 48px;
+
+}
+
+
+ul,
+li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+img{
+    width: 28px;
+    height: 28px;
+    fill: aquamarine;
+}
+
+.container{
+    display: grid;
+    height: 100vh;
+    grid-template-rows:  auto 1frs;
+    grid-template-columns: 20% 2fr minmax(15%, 1fr);
+   
+}
+
+.sidebar{
+    background-color: rgb(15, 149, 211);
+    
+}
