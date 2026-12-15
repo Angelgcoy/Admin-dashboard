@@ -42,7 +42,7 @@ img{
 
 .container{
     display: grid;
-   
+   height: 100vh;
     grid-template-rows:  auto 1fr;
     grid-template-columns: 20% 2fr minmax(15%, 1fr);
 
@@ -113,6 +113,7 @@ input[type="search"]::placeholder {
 .header .bottom{
     grid-row:2/3;
     display: grid;
+    align-items: center;
     grid-template-columns: max-content minmax(250px, 2fr) minmax(50px,500px);
     margin-bottom: 20px;
 }
@@ -152,4 +153,68 @@ margin-right: 20px;
     background-color: brown;
     grid-row: 2/3;
     grid-column: 2/4;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap:23px;
+    padding-left:18px
+}
+
+.cards-section{
+    grid-row: 1/3;
+    grid-column: 1/2;
+}
+
+
+
+p, h3{
+    word-break: break-all;
+    margin: 0;
+    padding:0
+}
+
+.cards{
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(400px,1fr)  );
+    gap:25px;
+    background-color:green
+}
+
+.card{
+    padding:10% 15px 32px 15px;
+    background-color: blanchedalmond;
+    display: grid;
+    grid-template-rows: 20px 10px 1fr;
+    gap:8px;
+    border-radius: 20px;
+    height:250px;
+    
+}
+
+.card-options{
+    display: grid;
+    justify-self: end;
+    align-content: end;
+    grid-template-columns:repeat(3,max-content );
+    gap:15px
+}
+
+.card p{
+    margin-bottom: 20px;
+}
+
+.announcements-section{
+    grid-column:2/3 ;
+    display: grid;
+}
+
+.trending{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    display: grid;
+}
+
+.section-id{
+    margin-top: 40px;
+    margin-bottom: 15px;
 }
