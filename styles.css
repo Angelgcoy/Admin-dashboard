@@ -22,6 +22,12 @@ li{
     
 }
 
+.avatar{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
 li{
     display: flex;
     flex-direction: row;
@@ -36,9 +42,10 @@ img{
 
 .container{
     display: grid;
-    height: 100vh;
+   
     grid-template-rows:  auto 1fr;
     grid-template-columns: 20% 2fr minmax(15%, 1fr);
+
    
 }
 
@@ -63,36 +70,82 @@ img{
     display: grid;
     grid-template-rows: auto auto;
     padding-left:40px;
-    padding-top: 20px;
+    padding-right: 5%;
 }
 
 .header .top{
     grid-row: 1/2;
     display: grid;
-    grid-template-columns: 70% auto;
+    grid-template-columns: minmax(100px,2fr) auto;
+    align-content: center;
+    grid-template-rows: 100px;
+    gap: 25px;
 }
 
 .top .search-bar {
     grid-column:1/2;
     display:grid;
-    grid-template-columns:max-content 1fr;
-    gap:15px;
-    
-
+    align-content: center;
+    grid-template-columns:clamp(10px, 15px, 30px) 90%;
+    gap:15px; 
 }
 .search-bar input[type="search"]{
     width:100%;
+    border: none;
+    border-radius: 20px;
+}
+.search-bar input[type="search"]:focus{
+    outline: none;
+
+}
+input[type="search"]::placeholder {
+  color: transparent;
 }
 
 .top .signature{
     grid-column: 2/3;
-    justify-content: center;
+    align-items: center;
     display:grid;
-    grid-template-columns:repeat(3, max-content);
-    gap: 40px;
+    grid-template-columns:repeat(2, minmax(30px,80px)) minmax(30px,200px);
+    justify-items: center;
+    
 }
 .header .bottom{
     grid-row:2/3;
+    display: grid;
+    grid-template-columns: max-content minmax(250px, 2fr) minmax(50px,500px);
+    margin-bottom: 20px;
+}
+
+.avatar-header{
+width: 100px;
+height: 100px;
+border-radius: 50%;
+object-fit: cover;
+margin-right: 20px;
+
+}
+
+.bottom ul{
+    display:grid;
+    padding-top: 20px;
+    justify-items: center;
+    align-content: center;
+    gap:20px; 
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+}
+
+.bottom button{
+    width: clamp(50px, 120px, 250px);
+    height: 40px;
+    border-radius: 18px;
+    border: none;
+    background-color: red;
+    
+}
+
+.bottom img{
+    gap:20px
 }
 
 .main-section{
